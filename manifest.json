@@ -1,0 +1,15 @@
+{
+  "provider_type": "bitiful",
+  "access_provider_type": "bitiful",
+  "capability": "deploy",
+  "protocol_version": 4,
+  "binary": "bitiful.exe",
+  "icon": "bitiful.svg",
+  "usages": [
+    "hosting"
+  ],
+  "display_name_key": "plugin.bitiful.name",
+  "description": "Replace an existing Bitiful certificate by name.",
+  "version": "0.1.0",
+  "category": "cdn"
+}

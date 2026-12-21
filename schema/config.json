@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "bitiful",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "deployTarget",
+        "valueType": "select",
+        "labelKey": "plugin.bitiful.deployTarget",
+        "required": true,
+        "default": "certificate",
+        "options": [
+          {
+            "value": "certificate",
+            "labelKey": "plugin.bitiful.deployTarget.certificate"
+          }
+        ]
+      },
+      {
+        "name": "certificateName",
+        "valueType": "text",
+        "labelKey": "plugin.bitiful.certificateName",
+        "required": true,
+        "extraKey": "plugin.bitiful.certificateName.help",
+        "placeholderKey": "plugin.bitiful.certificateName.placeholder",
+        "tooltipKey": "plugin.bitiful.certificateName.tooltip",
+        "tooltipHtml": true
+      }
+    ]
+  }
+}

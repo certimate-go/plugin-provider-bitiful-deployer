@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "bitiful",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiToken",
+        "valueType": "secret",
+        "labelKey": "plugin.bitiful.apiToken",
+        "required": true,
+        "secret": true,
+        "tooltipKey": "plugin.bitiful.apiToken.tooltip",
+        "tooltipHtml": true,
+        "placeholderKey": "plugin.bitiful.apiToken.placeholder"
+      }
+    ]
+  }
+}

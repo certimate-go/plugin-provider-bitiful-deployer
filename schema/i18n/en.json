@@ -1,0 +1,13 @@
+{
+  "plugin.bitiful.name": "Bitiful",
+  "plugin.bitiful.description": "Replace an existing Bitiful certificate by name.",
+  "plugin.bitiful.apiToken": "Bitiful API token",
+  "plugin.bitiful.apiToken.placeholder": "Please enter Bitiful API token",
+  "plugin.bitiful.apiToken.tooltip": "For more information, see <a href=\"https://docs.bitiful.com/console/api-token\" target=\"_blank\">https://docs.bitiful.com/console/api-token</a>",
+  "plugin.bitiful.deployTarget": "Certificate deploy target",
+  "plugin.bitiful.deployTarget.certificate": "Certificate",
+  "plugin.bitiful.certificateName": "Bitiful certificate name",
+  "plugin.bitiful.certificateName.placeholder": "Please enter Bitiful certificate name",
+  "plugin.bitiful.certificateName.help": "Notes: An existing custom certificate can only be replaced. The new certificate must use the same encryption algorithm and cover all domains currently using it.",
+  "plugin.bitiful.certificateName.tooltip": "What is this? See <a href=\"https://console.bitiful.com/certificates\" target=\"_blank\">https://console.bitiful.com/certificates</a>"
+}

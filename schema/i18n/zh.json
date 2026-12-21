@@ -1,0 +1,13 @@
+{
+  "plugin.bitiful.name": "缤纷云",
+  "plugin.bitiful.description": "按证书名称替换缤纷云中已有的证书。",
+  "plugin.bitiful.apiToken": "缤纷云 API Token",
+  "plugin.bitiful.apiToken.placeholder": "请输入缤纷云 API Token",
+  "plugin.bitiful.apiToken.tooltip": "这是什么？请参阅 <a href=\"https://docs.bitiful.com/console/api-token\" target=\"_blank\">https://docs.bitiful.com/console/api-token</a>",
+  "plugin.bitiful.deployTarget": "证书部署方式",
+  "plugin.bitiful.deployTarget.certificate": "替换指定证书",
+  "plugin.bitiful.certificateName": "缤纷云证书名称",
+  "plugin.bitiful.certificateName.placeholder": "请输入缤纷云证书名称",
+  "plugin.bitiful.certificateName.help": "提示：仅支持替换已上传的自定义证书，新证书加密算法须与原证书一致且包含所有正在使用该证书的域名。",
+  "plugin.bitiful.certificateName.tooltip": "这是什么？请参阅 <a href=\"https://console.bitiful.com/certificates\" target=\"_blank\">https://console.bitiful.com/certificates</a>"
+}
